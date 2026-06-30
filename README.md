@@ -7,6 +7,11 @@
 
 Hand keypoint detection using MediaPipe + ROS2 Humble.
 
+
+## ROS2 Topics Running
+
+![ROS2 Topics](ros2_running.png)
+
 ## System Architecture
 Video -> MediaPipe HandLandmarker -> ROS2 Node -> Topic Publish
 
